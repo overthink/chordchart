@@ -1,0 +1,7 @@
+node_modules/
+.devbox/
+.vscode/
+*.local.json
+.env.local
+
+certificates
