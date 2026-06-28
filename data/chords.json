@@ -8,31 +8,38 @@
   "chordTypes": [
     {
       "id": "maj7",
-      "name": "Major 7"
+      "name": "Major 7",
+      "symbol": "maj7"
     },
     {
       "id": "min7",
-      "name": "Minor 7"
+      "name": "Minor 7",
+      "symbol": "m7"
     },
     {
       "id": "dom7",
-      "name": "Dom 7"
+      "name": "Dom 7",
+      "symbol": "7"
     },
     {
       "id": "m7b5",
-      "name": "Half dim (m7b5)"
+      "name": "Half dim (m7b5)",
+      "symbol": "m7b5"
     },
     {
       "id": "alt7",
-      "name": "7alt"
+      "name": "7alt",
+      "symbol": "7alt"
     },
     {
       "id": "dom7b9",
-      "name": "7b9"
+      "name": "7b9",
+      "symbol": "7b9"
     },
     {
       "id": "dim7",
-      "name": "Dim 7"
+      "name": "Dim 7",
+      "symbol": "dim"
     }
   ],
   "roots": [
@@ -54,6 +61,7 @@
       "root": "C",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Cmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -133,6 +141,7 @@
       "root": "C",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Cm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -212,6 +221,7 @@
       "root": "C",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "C7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -291,6 +301,7 @@
       "root": "C",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Cm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -370,6 +381,7 @@
       "root": "C",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "C7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -449,6 +461,7 @@
       "root": "C",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "C7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -528,6 +541,7 @@
       "root": "C",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Cdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -607,6 +621,7 @@
       "root": "Db",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Dbmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -686,6 +701,7 @@
       "root": "Db",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Dbm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -765,6 +781,7 @@
       "root": "Db",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "Db7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -844,6 +861,7 @@
       "root": "Db",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Dbm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -923,6 +941,7 @@
       "root": "Db",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "Db7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -1002,6 +1021,7 @@
       "root": "Db",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "Db7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -1081,6 +1101,7 @@
       "root": "Db",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Dbdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -1160,6 +1181,7 @@
       "root": "D",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Dmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -1239,6 +1261,7 @@
       "root": "D",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Dm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -1318,6 +1341,7 @@
       "root": "D",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "D7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -1397,6 +1421,7 @@
       "root": "D",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Dm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -1476,6 +1501,7 @@
       "root": "D",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "D7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -1555,6 +1581,7 @@
       "root": "D",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "D7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -1634,6 +1661,7 @@
       "root": "D",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Ddim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -1713,6 +1741,7 @@
       "root": "Eb",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Ebmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -1792,6 +1821,7 @@
       "root": "Eb",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Ebm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -1871,6 +1901,7 @@
       "root": "Eb",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "Eb7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -1950,6 +1981,7 @@
       "root": "Eb",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Ebm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -2029,6 +2061,7 @@
       "root": "Eb",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "Eb7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -2108,6 +2141,7 @@
       "root": "Eb",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "Eb7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -2187,6 +2221,7 @@
       "root": "Eb",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Ebdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -2266,6 +2301,7 @@
       "root": "E",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Emaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -2345,6 +2381,7 @@
       "root": "E",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Em7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -2424,6 +2461,7 @@
       "root": "E",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "E7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -2503,6 +2541,7 @@
       "root": "E",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Em7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -2582,6 +2621,7 @@
       "root": "E",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "E7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -2661,6 +2701,7 @@
       "root": "E",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "E7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -2740,6 +2781,7 @@
       "root": "E",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Edim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -2819,6 +2861,7 @@
       "root": "F",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Fmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -2898,6 +2941,7 @@
       "root": "F",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Fm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -2977,6 +3021,7 @@
       "root": "F",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "F7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -3056,6 +3101,7 @@
       "root": "F",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Fm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -3135,6 +3181,7 @@
       "root": "F",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "F7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -3214,6 +3261,7 @@
       "root": "F",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "F7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -3293,6 +3341,7 @@
       "root": "F",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Fdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -3372,6 +3421,7 @@
       "root": "Gb",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Gbmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -3451,6 +3501,7 @@
       "root": "Gb",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Gbm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -3530,6 +3581,7 @@
       "root": "Gb",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "Gb7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -3609,6 +3661,7 @@
       "root": "Gb",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Gbm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -3688,6 +3741,7 @@
       "root": "Gb",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "Gb7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -3767,6 +3821,7 @@
       "root": "Gb",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "Gb7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -3846,6 +3901,7 @@
       "root": "Gb",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Gbdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -3925,6 +3981,7 @@
       "root": "G",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Gmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -4004,6 +4061,7 @@
       "root": "G",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Gm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -4083,6 +4141,7 @@
       "root": "G",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "G7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -4162,6 +4221,7 @@
       "root": "G",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Gm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -4241,6 +4301,7 @@
       "root": "G",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "G7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -4320,6 +4381,7 @@
       "root": "G",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "G7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -4399,6 +4461,7 @@
       "root": "G",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Gdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -4478,6 +4541,7 @@
       "root": "Ab",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Abmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -4557,6 +4621,7 @@
       "root": "Ab",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Abm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -4636,6 +4701,7 @@
       "root": "Ab",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "Ab7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -4715,6 +4781,7 @@
       "root": "Ab",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Abm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -4794,6 +4861,7 @@
       "root": "Ab",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "Ab7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -4873,6 +4941,7 @@
       "root": "Ab",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "Ab7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -4952,6 +5021,7 @@
       "root": "Ab",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Abdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -5031,6 +5101,7 @@
       "root": "A",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Amaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -5110,6 +5181,7 @@
       "root": "A",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Am7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -5189,6 +5261,7 @@
       "root": "A",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "A7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -5268,6 +5341,7 @@
       "root": "A",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Am7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -5347,6 +5421,7 @@
       "root": "A",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "A7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -5426,6 +5501,7 @@
       "root": "A",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "A7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -5505,6 +5581,7 @@
       "root": "A",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Adim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -5584,6 +5661,7 @@
       "root": "Bb",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Bbmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -5663,6 +5741,7 @@
       "root": "Bb",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Bbm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -5742,6 +5821,7 @@
       "root": "Bb",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "Bb7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -5821,6 +5901,7 @@
       "root": "Bb",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Bbm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -5900,6 +5981,7 @@
       "root": "Bb",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "Bb7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -5979,6 +6061,7 @@
       "root": "Bb",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "Bb7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -6058,6 +6141,7 @@
       "root": "Bb",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Bbdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -6137,6 +6221,7 @@
       "root": "B",
       "type": "maj7",
       "typeName": "Major 7",
+      "symbol": "Bmaj7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -6216,6 +6301,7 @@
       "root": "B",
       "type": "min7",
       "typeName": "Minor 7",
+      "symbol": "Bm7",
       "degreesA": "3-5-7-9",
       "degreesB": "7-9-3-5",
       "voicings": {
@@ -6295,6 +6381,7 @@
       "root": "B",
       "type": "dom7",
       "typeName": "Dom 7",
+      "symbol": "B7",
       "degreesA": "3-13-7-9",
       "degreesB": "7-9-3-13",
       "voicings": {
@@ -6374,6 +6461,7 @@
       "root": "B",
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
+      "symbol": "Bm7b5",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {
@@ -6453,6 +6541,7 @@
       "root": "B",
       "type": "alt7",
       "typeName": "7alt",
+      "symbol": "B7alt",
       "degreesA": "3-b13-7-#9",
       "degreesB": "7-#9-3-b13",
       "voicings": {
@@ -6532,6 +6621,7 @@
       "root": "B",
       "type": "dom7b9",
       "typeName": "7b9",
+      "symbol": "B7b9",
       "degreesA": "3-5-7-b9",
       "degreesB": "7-b9-3-5",
       "voicings": {
@@ -6611,6 +6701,7 @@
       "root": "B",
       "type": "dim7",
       "typeName": "Dim 7",
+      "symbol": "Bdim",
       "degreesA": "3-5-7-1",
       "degreesB": "7-1-3-5",
       "voicings": {

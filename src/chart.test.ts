@@ -68,6 +68,22 @@ test("major-scale degree relabelling", () => {
   assert.equal(get("C", "dim7").voicings.A.majorDegrees, "b3-b5-bb7-1");
 });
 
+test("lead-sheet symbols", () => {
+  const want: Record<string, string> = {
+    maj7: "Cmaj7",
+    min7: "Cm7",
+    dom7: "C7",
+    m7b5: "Cm7b5",
+    alt7: "C7alt",
+    dom7b9: "C7b9",
+    dim7: "Cdim",
+  };
+  for (const [type, symbol] of Object.entries(want)) {
+    assert.equal(get("C", type).symbol, symbol, type);
+  }
+  assert.equal(get("Eb", "min7").symbol, "Ebm7");
+});
+
 test("octave-tagged note names", () => {
   assert.deepEqual(
     get("C", "maj7").voicings.A.notes.map((n) => n.octaveName),

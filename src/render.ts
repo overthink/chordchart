@@ -16,7 +16,7 @@ const esc = (s: string): string =>
 function chip(n: VoicedNote): string {
   return (
     `<div class="chip">` +
-    `<span class="chip-note">${esc(n.octaveName)}</span>` +
+    `<span class="chip-note">${esc(n.name)}</span>` +
     `<span class="chip-deg deg-chord">${esc(n.chordDegree)}</span>` +
     `<span class="chip-deg deg-major">${esc(n.majorDegree)}</span>` +
     `</div>`
@@ -26,7 +26,7 @@ function chip(n: VoicedNote): string {
 function voicingBlock(variant: string, v: Voicing): string {
   return (
     `<div class="voicing">` +
-    `<div class="vhead"><span class="variant">${variant}</span>` +
+    `<div class="vhead"><span class="variant">Type ${variant}</span>` +
     `<span class="formula"><span class="deg-chord">${esc(v.chordDegrees)}</span>` +
     `<span class="deg-major">${esc(v.majorDegrees)}</span></span></div>` +
     keyboardSvg(v.notes.map((n) => n.midi)) +
@@ -42,11 +42,11 @@ function chordCard(c: ChartChord, range: string): string {
   }
   const oor = (["A", "B"] as const).filter((x) => !c.voicings[x].possible);
   const note = oor.length
-    ? `<p class="oor">Voicing ${oor.join(" &amp; ")} fall${oor.length > 1 ? "" : "s"} outside ${range}</p>`
+    ? `<p class="oor">Type ${oor.join(" &amp; Type ")} fall${oor.length > 1 ? "" : "s"} outside ${range}</p>`
     : "";
   return (
     `<article class="card">` +
-    `<h3>${esc(c.root)} <span class="ctype">${esc(c.typeName)}</span></h3>` +
+    `<h3 title="${esc(c.root)} ${esc(c.typeName)}">${esc(c.symbol)}</h3>` +
     blocks.join("") +
     note +
     `</article>`
@@ -94,8 +94,7 @@ main { padding:18px 20px 60px; max-width:1180px; margin:0 auto; }
 .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:11px;
   padding:14px 14px 10px; }
-.card h3 { margin:0 0 10px; font-size:16px; }
-.card h3 .ctype { color:var(--muted); font-weight:500; }
+.card h3 { margin:0 0 10px; font-size:17px; font-variant-ligatures:none; }
 .voicing { margin-bottom:12px; }
 .vhead { display:flex; align-items:baseline; gap:8px; margin-bottom:5px; }
 .variant { font-weight:700; background:var(--bg); border:1px solid var(--line);

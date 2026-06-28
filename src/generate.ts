@@ -14,6 +14,8 @@ export interface ChartChord {
   root: string;
   type: string;
   typeName: string;
+  /** Lead-sheet symbol, e.g. "Cmaj7", "Ebm7", "Gb7alt". */
+  symbol: string;
   /** Chord-relative type-A / type-B degree strings, e.g. "3-13-7-9" / "7-9-3-13". */
   degreesA: string;
   degreesB: string;
@@ -22,7 +24,7 @@ export interface ChartChord {
 
 export interface Chart {
   range: { low: string; lowMidi: number; high: string; highMidi: number };
-  chordTypes: { id: string; name: string }[];
+  chordTypes: { id: string; name: string; symbol: string }[];
   roots: string[];
   chords: ChartChord[];
 }
@@ -37,6 +39,7 @@ export function buildChart(): Chart {
         root: noteName(root),
         type: ct.id,
         typeName: ct.name,
+        symbol: noteName(root) + ct.symbol,
         degreesA: A.chordDegrees,
         degreesB: B.chordDegrees,
         voicings: { A, B },
@@ -45,7 +48,7 @@ export function buildChart(): Chart {
   }
   return {
     range: { low: "D3", lowMidi: LOW_MIDI, high: "G4", highMidi: HIGH_MIDI },
-    chordTypes: CHORD_TYPES.map((c) => ({ id: c.id, name: c.name })),
+    chordTypes: CHORD_TYPES.map((c) => ({ id: c.id, name: c.name, symbol: c.symbol })),
     roots: ROOTS.map(noteName),
     chords,
   };

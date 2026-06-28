@@ -15,6 +15,8 @@ export interface Tone {
 export interface ChordType {
   id: string;
   name: string;
+  /** Lead-sheet symbol suffix appended to the root, e.g. "maj7" -> "Cmaj7". */
+  symbol: string;
   /** Type-A tones, bottom to top. */
   tonesA: Tone[];
 }
@@ -26,13 +28,13 @@ const t = (chordDegree: string, slot: number, semitones: number): Tone => ({
 });
 
 export const CHORD_TYPES: ChordType[] = [
-  { id: "maj7", name: "Major 7", tonesA: [t("3", 3, 4), t("5", 5, 7), t("7", 7, 11), t("9", 9, 14)] },
-  { id: "min7", name: "Minor 7", tonesA: [t("3", 3, 3), t("5", 5, 7), t("7", 7, 10), t("9", 9, 14)] },
-  { id: "dom7", name: "Dom 7", tonesA: [t("3", 3, 4), t("13", 13, 21), t("7", 7, 10), t("9", 9, 14)] },
-  { id: "m7b5", name: "Half dim (m7b5)", tonesA: [t("3", 3, 3), t("5", 5, 6), t("7", 7, 10), t("1", 1, 0)] },
-  { id: "alt7", name: "7alt", tonesA: [t("3", 3, 4), t("b13", 13, 20), t("7", 7, 10), t("#9", 9, 15)] },
-  { id: "dom7b9", name: "7b9", tonesA: [t("3", 3, 4), t("5", 5, 7), t("7", 7, 10), t("b9", 9, 13)] },
-  { id: "dim7", name: "Dim 7", tonesA: [t("3", 3, 3), t("5", 5, 6), t("7", 7, 9), t("1", 1, 0)] },
+  { id: "maj7", name: "Major 7", symbol: "maj7", tonesA: [t("3", 3, 4), t("5", 5, 7), t("7", 7, 11), t("9", 9, 14)] },
+  { id: "min7", name: "Minor 7", symbol: "m7", tonesA: [t("3", 3, 3), t("5", 5, 7), t("7", 7, 10), t("9", 9, 14)] },
+  { id: "dom7", name: "Dom 7", symbol: "7", tonesA: [t("3", 3, 4), t("13", 13, 21), t("7", 7, 10), t("9", 9, 14)] },
+  { id: "m7b5", name: "Half dim (m7b5)", symbol: "m7b5", tonesA: [t("3", 3, 3), t("5", 5, 6), t("7", 7, 10), t("1", 1, 0)] },
+  { id: "alt7", name: "7alt", symbol: "7alt", tonesA: [t("3", 3, 4), t("b13", 13, 20), t("7", 7, 10), t("#9", 9, 15)] },
+  { id: "dom7b9", name: "7b9", symbol: "7b9", tonesA: [t("3", 3, 4), t("5", 5, 7), t("7", 7, 10), t("b9", 9, 13)] },
+  { id: "dim7", name: "Dim 7", symbol: "dim", tonesA: [t("3", 3, 3), t("5", 5, 6), t("7", 7, 9), t("1", 1, 0)] },
 ];
 
 /** Rotate a type-A tone list into its type-B order: x-y-z-w -> z-w-x-y. */
