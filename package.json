@@ -1,0 +1,23 @@
+{
+  "name": "chordchart",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static reference of left-hand rootless jazz voicings for all 12 roots.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "gen": "node src/generate.ts",
+    "render": "node src/render.ts",
+    "build": "pnpm gen && pnpm render",
+    "serve": "node src/serve.ts",
+    "dev": "node src/serve.ts --watch",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0"
+  }
+}

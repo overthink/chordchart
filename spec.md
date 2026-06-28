@@ -36,3 +36,13 @@ the dom7 is formed from the mixolydian mode, not the major scale. This is quite
 confusing and it would be nice to have a toggle to see scale degrees relative
 to the major scale too.
 
+# Design approach
+
+Let's build a json file describing the chords and then something that can
+render them to our final html doc. I say this because I expect to create other
+tools that will want to know these chords in a structured way.
+
+# Tech details
+
+- Node 24
+- Code should be typescript

@@ -1,0 +1,6690 @@
+{
+  "range": {
+    "low": "D3",
+    "lowMidi": 50,
+    "high": "G4",
+    "highMidi": 67
+  },
+  "chordTypes": [
+    {
+      "id": "maj7",
+      "name": "Major 7"
+    },
+    {
+      "id": "min7",
+      "name": "Minor 7"
+    },
+    {
+      "id": "dom7",
+      "name": "Dom 7"
+    },
+    {
+      "id": "m7b5",
+      "name": "Half dim (m7b5)"
+    },
+    {
+      "id": "alt7",
+      "name": "7alt"
+    },
+    {
+      "id": "dom7b9",
+      "name": "7b9"
+    },
+    {
+      "id": "dim7",
+      "name": "Dim 7"
+    }
+  ],
+  "roots": [
+    "C",
+    "Db",
+    "D",
+    "Eb",
+    "E",
+    "F",
+    "Gb",
+    "G",
+    "Ab",
+    "A",
+    "Bb",
+    "B"
+  ],
+  "chords": [
+    {
+      "root": "C",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "E",
+              "octaveName": "E3",
+              "midi": 52,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "C",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Eb",
+              "octaveName": "Eb3",
+              "midi": 51,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "C",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "E",
+              "octaveName": "E3",
+              "midi": 52,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "C",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Eb",
+              "octaveName": "Eb3",
+              "midi": 51,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "C",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "E",
+              "octaveName": "E3",
+              "midi": 52,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "D#",
+              "octaveName": "D#4",
+              "midi": 63,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "D#",
+              "octaveName": "D#4",
+              "midi": 63,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "C",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "E",
+              "octaveName": "E3",
+              "midi": 52,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "C",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Eb",
+              "octaveName": "Eb3",
+              "midi": 51,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Db",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Db",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "Db",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "Db",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Abb",
+              "octaveName": "Abb3",
+              "midi": 55,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Abb",
+              "octaveName": "Abb4",
+              "midi": 67,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Db",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb4",
+              "midi": 69,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "Db",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Db",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Abb",
+              "octaveName": "Abb3",
+              "midi": 55,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Cbb",
+              "octaveName": "Cbb4",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Cbb",
+              "octaveName": "Cbb4",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Abb",
+              "octaveName": "Abb4",
+              "midi": 67,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "D",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "D",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "D",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "B",
+              "octaveName": "B4",
+              "midi": 71,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "D",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "D",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E#",
+              "octaveName": "E#4",
+              "midi": 65,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E#",
+              "octaveName": "E#4",
+              "midi": 65,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "D",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "D",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Eb",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Eb",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "Eb",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C5",
+              "midi": 72,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "Eb",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb4",
+              "midi": 69,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Eb",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb5",
+              "midi": 71,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "Eb",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Eb",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Dbb",
+              "octaveName": "Dbb4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Dbb",
+              "octaveName": "Dbb4",
+              "midi": 60,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb4",
+              "midi": 69,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "E",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "D#",
+              "octaveName": "D#4",
+              "midi": 63,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "D#",
+              "octaveName": "D#3",
+              "midi": 51,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "E",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "E",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "E",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E3",
+              "midi": 52,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "E",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F##",
+              "octaveName": "F##4",
+              "midi": 67,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F##",
+              "octaveName": "F##3",
+              "midi": 55,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "E",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "E",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "F",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "E",
+              "octaveName": "E3",
+              "midi": 52,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "F",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Eb",
+              "octaveName": "Eb3",
+              "midi": 51,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "F",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Eb",
+              "octaveName": "Eb3",
+              "midi": 51,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "F",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Eb",
+              "octaveName": "Eb3",
+              "midi": 51,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "F",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#4",
+              "midi": 68,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Eb",
+              "octaveName": "Eb3",
+              "midi": 51,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "F",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Eb",
+              "octaveName": "Eb3",
+              "midi": 51,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "F",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb3",
+              "midi": 50,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Gb",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Gb",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "Gb",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "Gb",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Dbb",
+              "octaveName": "Dbb4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Dbb",
+              "octaveName": "Dbb4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Gb",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "Gb",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Abb",
+              "octaveName": "Abb4",
+              "midi": 67,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Abb",
+              "octaveName": "Abb3",
+              "midi": 55,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Gb",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Dbb",
+              "octaveName": "Dbb4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Fbb",
+              "octaveName": "Fbb4",
+              "midi": 63,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Fbb",
+              "octaveName": "Fbb3",
+              "midi": 51,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Dbb",
+              "octaveName": "Dbb4",
+              "midi": 60,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "G",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "G",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "G",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "G",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "G",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A#",
+              "octaveName": "A#4",
+              "midi": 70,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A#",
+              "octaveName": "A#3",
+              "midi": 58,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "G",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "G",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Fb",
+              "octaveName": "Fb3",
+              "midi": 52,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Ab",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Ab",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "Ab",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "Ab",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Ab",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B4",
+              "midi": 71,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "Ab",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb4",
+              "midi": 69,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bbb",
+              "octaveName": "Bbb3",
+              "midi": 57,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Ab",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Gbb",
+              "octaveName": "Gbb4",
+              "midi": 65,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Gbb",
+              "octaveName": "Gbb3",
+              "midi": 53,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Ebb",
+              "octaveName": "Ebb4",
+              "midi": 62,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "A",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#4",
+              "midi": 68,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B4",
+              "midi": 71,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "A",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B4",
+              "midi": 71,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "A",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B4",
+              "midi": 71,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "A",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "A",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B#",
+              "octaveName": "B#4",
+              "midi": 72,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B#",
+              "octaveName": "B#3",
+              "midi": 60,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "A",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "E",
+              "octaveName": "E4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "A",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A4",
+              "midi": 69,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Eb",
+              "octaveName": "Eb4",
+              "midi": 63,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Bb",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Bb",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C5",
+              "midi": 72,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "Bb",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "Bb",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab4",
+              "midi": 68,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "Bb",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb3",
+              "midi": 54,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "Gb",
+              "octaveName": "Gb4",
+              "midi": 66,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "Bb",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "Cb",
+              "octaveName": "Cb4",
+              "midi": 59,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "Bb",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Abb",
+              "octaveName": "Abb4",
+              "midi": 67,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb4",
+              "midi": 70,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Abb",
+              "octaveName": "Abb3",
+              "midi": 55,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "Bb",
+              "octaveName": "Bb3",
+              "midi": 58,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "Db",
+              "octaveName": "Db4",
+              "midi": 61,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "Fb",
+              "octaveName": "Fb4",
+              "midi": 64,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "B",
+      "type": "maj7",
+      "typeName": "Major 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D#",
+              "octaveName": "D#3",
+              "midi": 51,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "A#",
+              "octaveName": "A#3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "3-5-7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "A#",
+              "octaveName": "A#3",
+              "midi": 58,
+              "chordDegree": "7",
+              "majorDegree": "7"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "D#",
+              "octaveName": "D#4",
+              "midi": 63,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "7-9-3-5"
+        }
+      }
+    },
+    {
+      "root": "B",
+      "type": "min7",
+      "typeName": "Minor 7",
+      "degreesA": "3-5-7-9",
+      "degreesB": "7-9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-9",
+          "majorDegrees": "b3-5-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-9-3-5",
+          "majorDegrees": "b7-9-b3-5"
+        }
+      }
+    },
+    {
+      "root": "B",
+      "type": "dom7",
+      "typeName": "Dom 7",
+      "degreesA": "3-13-7-9",
+      "degreesB": "7-9-3-13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D#",
+              "octaveName": "D#3",
+              "midi": 51,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#3",
+              "midi": 56,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-13-7-9",
+          "majorDegrees": "3-13-b7-9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C#",
+              "octaveName": "C#4",
+              "midi": 61,
+              "chordDegree": "9",
+              "majorDegree": "9"
+            },
+            {
+              "name": "D#",
+              "octaveName": "D#4",
+              "midi": 63,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G#",
+              "octaveName": "G#4",
+              "midi": 68,
+              "chordDegree": "13",
+              "majorDegree": "13"
+            }
+          ],
+          "possible": false,
+          "chordDegrees": "7-9-3-13",
+          "majorDegrees": "b7-9-3-13"
+        }
+      }
+    },
+    {
+      "root": "B",
+      "type": "m7b5",
+      "typeName": "Half dim (m7b5)",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-b7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "b7-1-b3-b5"
+        }
+      }
+    },
+    {
+      "root": "B",
+      "type": "alt7",
+      "typeName": "7alt",
+      "degreesA": "3-b13-7-#9",
+      "degreesB": "7-#9-3-b13",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D#",
+              "octaveName": "D#3",
+              "midi": 51,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G3",
+              "midi": 55,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C##",
+              "octaveName": "C##4",
+              "midi": 62,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-b13-7-#9",
+          "majorDegrees": "3-b13-b7-#9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C##",
+              "octaveName": "C##4",
+              "midi": 62,
+              "chordDegree": "#9",
+              "majorDegree": "#9"
+            },
+            {
+              "name": "D#",
+              "octaveName": "D#4",
+              "midi": 63,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "G",
+              "octaveName": "G4",
+              "midi": 67,
+              "chordDegree": "b13",
+              "majorDegree": "b13"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-#9-3-b13",
+          "majorDegrees": "b7-#9-3-b13"
+        }
+      }
+    },
+    {
+      "root": "B",
+      "type": "dom7b9",
+      "typeName": "7b9",
+      "degreesA": "3-5-7-b9",
+      "degreesB": "7-b9-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D#",
+              "octaveName": "D#3",
+              "midi": 51,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#3",
+              "midi": 54,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            },
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-b9",
+          "majorDegrees": "3-5-b7-b9"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "A",
+              "octaveName": "A3",
+              "midi": 57,
+              "chordDegree": "7",
+              "majorDegree": "b7"
+            },
+            {
+              "name": "C",
+              "octaveName": "C4",
+              "midi": 60,
+              "chordDegree": "b9",
+              "majorDegree": "b9"
+            },
+            {
+              "name": "D#",
+              "octaveName": "D#4",
+              "midi": 63,
+              "chordDegree": "3",
+              "majorDegree": "3"
+            },
+            {
+              "name": "F#",
+              "octaveName": "F#4",
+              "midi": 66,
+              "chordDegree": "5",
+              "majorDegree": "5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-b9-3-5",
+          "majorDegrees": "b7-b9-3-5"
+        }
+      }
+    },
+    {
+      "root": "B",
+      "type": "dim7",
+      "typeName": "Dim 7",
+      "degreesA": "3-5-7-1",
+      "degreesB": "7-1-3-5",
+      "voicings": {
+        "A": {
+          "notes": [
+            {
+              "name": "D",
+              "octaveName": "D3",
+              "midi": 50,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F3",
+              "midi": 53,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            },
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "3-5-7-1",
+          "majorDegrees": "b3-b5-bb7-1"
+        },
+        "B": {
+          "notes": [
+            {
+              "name": "Ab",
+              "octaveName": "Ab3",
+              "midi": 56,
+              "chordDegree": "7",
+              "majorDegree": "bb7"
+            },
+            {
+              "name": "B",
+              "octaveName": "B3",
+              "midi": 59,
+              "chordDegree": "1",
+              "majorDegree": "1"
+            },
+            {
+              "name": "D",
+              "octaveName": "D4",
+              "midi": 62,
+              "chordDegree": "3",
+              "majorDegree": "b3"
+            },
+            {
+              "name": "F",
+              "octaveName": "F4",
+              "midi": 65,
+              "chordDegree": "5",
+              "majorDegree": "b5"
+            }
+          ],
+          "possible": true,
+          "chordDegrees": "7-1-3-5",
+          "majorDegrees": "bb7-1-b3-b5"
+        }
+      }
+    }
+  ]
+}
