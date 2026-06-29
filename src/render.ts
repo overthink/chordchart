@@ -1,4 +1,4 @@
-// Renders the chart to a single self-contained dist/index.html (inline CSS/JS/SVG, no
+// Renders the chart to a single self-contained docs/index.html (inline CSS/JS/SVG, no
 // external requests — it can be opened from disk or hosted as a plain static file).
 // Run with `node src/render.ts` (or `pnpm render`); reads the chart via buildChart().
 
@@ -466,10 +466,11 @@ export function renderHtml(chart: Chart): string {
 
 export function writeHtml(): string {
   const here = dirname(fileURLToPath(import.meta.url));
-  const outDir = join(here, "..", "dist");
+  const outDir = join(here, "..", "docs"); // GitHub Pages serves the site from /docs on main
   const outPath = join(outDir, "index.html");
   mkdirSync(outDir, { recursive: true });
   writeFileSync(outPath, renderHtml(buildChart()));
+  writeFileSync(join(outDir, ".nojekyll"), ""); // skip Jekyll processing of the static file
   return outPath;
 }
 

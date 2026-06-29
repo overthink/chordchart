@@ -1,9 +1,9 @@
-// A tiny zero-dependency dev server for the static site. Serves dist/ over HTTP and, with
+// A tiny zero-dependency dev server for the static site. Serves docs/ over HTTP and, with
 // --watch, rebuilds on any change under src/ and live-reloads the browser via SSE.
-//   node src/serve.ts            -> build once, serve dist/ on :8080
+//   node src/serve.ts            -> build once, serve docs/ on :8080
 //   node src/serve.ts --watch    -> also rebuild + auto-reload on source edits
 // Port via --port <n> or PORT env. The reload snippet is injected only into served HTML,
-// so the built dist/index.html stays clean for hosting.
+// so the built docs/index.html stays clean for hosting.
 
 import { createServer, type ServerResponse } from "node:http";
 import { readFile } from "node:fs/promises";
@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 
 const run = promisify(execFile);
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
-const distRoot = join(repoRoot, "dist");
+const siteRoot = join(repoRoot, "docs");
 
 const args = process.argv.slice(2);
 const optAfter = (flag: string): string | undefined => {
@@ -80,8 +80,8 @@ const server = createServer(async (req, res) => {
   }
 
   const rel = url.pathname === "/" ? "/index.html" : decodeURIComponent(url.pathname);
-  const filePath = normalize(join(distRoot, rel));
-  if (filePath !== distRoot && !filePath.startsWith(distRoot + sep)) {
+  const filePath = normalize(join(siteRoot, rel));
+  if (filePath !== siteRoot && !filePath.startsWith(siteRoot + sep)) {
     res.writeHead(403).end("Forbidden");
     return;
   }
@@ -101,7 +101,7 @@ const server = createServer(async (req, res) => {
   }
 });
 
-await build(); // ensure dist/ is fresh before first request
+await build(); // ensure docs/ is fresh before first request
 
 if (doWatch) {
   let timer: NodeJS.Timeout | undefined;
@@ -114,5 +114,5 @@ if (doWatch) {
 }
 
 server.listen(port, () => {
-  console.log(`serving dist/ at http://localhost:${port}${doWatch ? "  (live reload on)" : ""}`);
+  console.log(`serving docs/ at http://localhost:${port}${doWatch ? "  (live reload on)" : ""}`);
 });
