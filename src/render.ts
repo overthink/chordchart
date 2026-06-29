@@ -428,7 +428,7 @@ export function renderHtml(chart: Chart): string {
 <body data-degrees="chord">
 <header>
   <h1>Left-hand jazz voicings</h1>
-  <p class="sub">One memorable rootless voicing per chord, voiced in the ${range} register.
+  <p class="sub">Rootless voicings in the ${range} register.
      Type&nbsp;A puts the 3rd on the bottom; type&nbsp;B puts the 7th on the bottom.</p>
   <div class="controls">
     <div>
