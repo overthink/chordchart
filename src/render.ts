@@ -25,7 +25,7 @@ function chip(n: VoicedNote): string {
 
 function voicingBlock(variant: string, v: Voicing): string {
   return (
-    `<div class="voicing">` +
+    `<div class="voicing" data-variant="${variant}">` +
     `<div class="vhead"><span class="variant">Type ${variant}</span>` +
     `<span class="formula"><span class="deg-chord">${esc(v.chordDegrees)}</span>` +
     `<span class="deg-major">${esc(v.majorDegrees)}</span></span></div>` +
@@ -45,7 +45,7 @@ function chordCard(c: ChartChord, range: string): string {
     ? `<p class="oor">Type ${oor.join(" &amp; Type ")} fall${oor.length > 1 ? "" : "s"} outside ${range}</p>`
     : "";
   return (
-    `<article class="card">` +
+    `<article class="card" data-pc="${c.rootPc}" data-type="${esc(c.type)}" data-symbol="${esc(c.symbol)}">` +
     `<h3 title="${esc(c.root)} ${esc(c.typeName)}">${esc(c.symbol)}</h3>` +
     blocks.join("") +
     note +
@@ -86,15 +86,29 @@ h1 { font-size:18px; margin:0 0 2px; }
 .deg-toggle button { border-radius:0; }
 .deg-toggle button:first-child { border-radius:7px 0 0 7px; }
 .deg-toggle button:last-child { border-radius:0 7px 7px 0; border-left:0; }
-.ctrl-label { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+.ctrl-label { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; margin-bottom:5px; }
+.ctrl-label .hint { text-transform:none; letter-spacing:0; font-weight:400; opacity:.8; }
+.controls .grow { flex:1 1 280px; min-width:240px; }
+.prog-input { display:flex; gap:6px; }
+.prog-input input { flex:1; font:inherit; padding:6px 10px; border:1px solid var(--line);
+  border-radius:7px; background:var(--card); color:var(--ink); }
+.prog-input input:focus { outline:2px solid var(--accent); outline-offset:-1px; border-color:var(--accent); }
+.prog-input button { font:inherit; cursor:pointer; border:1px solid var(--line); background:var(--card);
+  color:var(--ink); border-radius:7px; padding:6px 11px; }
+.prog-error { color:#c0392b; font-size:12px; min-height:15px; margin-top:4px; }
 main { padding:18px 20px 60px; max-width:1180px; margin:0 auto; }
 .root { display:none; }
 .root.active { display:block; }
+.progression-view { display:none; }
+body.prog .root { display:none !important; }
+body.prog .progression-view { display:block; }
+body.prog .selector button.on { background:var(--card); color:var(--ink); border-color:var(--line); }
 .root-title { font-size:15px; color:var(--muted); font-weight:600; margin:0 0 12px; }
 .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:11px;
   padding:14px 14px 10px; }
 .card h3 { margin:0 0 10px; font-size:17px; font-variant-ligatures:none; }
+.card h3 .vtag { color:var(--muted); font-weight:500; }
 .voicing { margin-bottom:12px; }
 .vhead { display:flex; align-items:baseline; gap:8px; margin-bottom:5px; }
 .variant { font-weight:700; background:var(--bg); border:1px solid var(--line);
@@ -120,33 +134,172 @@ body[data-degrees="major"] .deg-chord { display:none; }
 footer { color:var(--muted); font-size:12px; padding:0 20px 40px; max-width:1180px; margin:0 auto; }
 
 @media print {
-  header { position:static; } .controls, .selector, .deg-toggle, footer { display:none; }
+  header { position:static; } .controls, .selector, .deg-toggle, .grow, footer { display:none; }
   .root { display:block !important; }
   .root + .root { page-break-before: always; }
   .cards { grid-template-columns:repeat(2,1fr); }
   .card { border-color:#999; break-inside:avoid; }
   .kbd .white.active { fill:#c8c8c8; } .kbd .black.active { fill:#000; }
   body { background:#fff; }
+  /* In progression mode, print only the chosen chords. */
+  body.prog .root { display:none !important; }
+  body.prog .progression-view { display:block; }
 }
 `;
 
 const SCRIPT = `
-document.querySelector('.selector').addEventListener('click', function (e) {
-  var btn = e.target.closest('button[data-root]');
-  if (!btn) return;
-  var root = btn.getAttribute('data-root');
-  document.querySelectorAll('.selector button').forEach(function (b) { b.classList.toggle('on', b === btn); });
-  document.querySelectorAll('.root').forEach(function (s) {
-    s.classList.toggle('active', s.getAttribute('data-root') === root);
+(function () {
+  var body = document.body;
+  var input = document.getElementById('prog');
+  var clearBtn = document.getElementById('prog-clear');
+  var errorEl = document.getElementById('prog-error');
+  var container = document.getElementById('prog-cards');
+
+  // "<pitchClass>:<typeId>" -> card element, so matching ignores enharmonic spelling.
+  var cardMap = {};
+  document.querySelectorAll('.card[data-type]').forEach(function (card) {
+    cardMap[card.getAttribute('data-pc') + ':' + card.getAttribute('data-type')] = card;
   });
-  window.scrollTo({ top: 0 });
-});
-document.querySelector('.deg-toggle').addEventListener('click', function (e) {
-  var btn = e.target.closest('button[data-degrees]');
-  if (!btn) return;
-  document.body.setAttribute('data-degrees', btn.getAttribute('data-degrees'));
-  document.querySelectorAll('.deg-toggle button').forEach(function (b) { b.classList.toggle('on', b === btn); });
-});
+
+  var LETTER_PC = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 };
+
+  // Map a chord-quality string to one of our seven type ids (accepts common aliases).
+  function quality(raw) {
+    var q = raw.replace(/\\s+/g, '').replace(/[\\u0394\\u2206\\u25b3]/g, 'maj')
+      .replace(/\\u00f8/g, 'm7b5').replace(/\\u00b0/g, 'dim');
+    var l = q.toLowerCase();
+    if (['m7b5', 'min7b5', '-7b5', 'm7-5', 'halfdim', 'h7'].indexOf(l) >= 0) return 'm7b5';
+    if (l === '7b9') return 'dom7b9';
+    if (['7alt', 'alt', 'alt7', 'altered'].indexOf(l) >= 0) return 'alt7';
+    if (['dim', 'dim7', 'o', 'o7'].indexOf(l) >= 0) return 'dim7';
+    // Major vs minor 7: case matters for a bare M / m, so test the original case here.
+    if (['maj7', 'maj', 'major', 'major7', 'ma7', 'ma', 'M7', 'M', 'Maj7', 'Maj', 'MA7'].indexOf(q) >= 0) return 'maj7';
+    if (['m7', 'm', 'min7', 'min', 'mi7', 'mi', '-7', '-', 'minor7', 'minor'].indexOf(q) >= 0) return 'min7';
+    if (['7', 'dom7', 'dom', 'dominant7', 'dominant'].indexOf(l) >= 0) return 'dom7';
+    if (l === '') return 'maj7';
+    if (/^maj/.test(l)) return 'maj7';
+    if (/^min|^mi|^-/.test(l)) return 'min7';
+    return null;
+  }
+
+  function parseChord(tok) {
+    var variant = null;
+    var vm = tok.match(/\\(([ABab])\\)$/);
+    if (vm) { variant = vm[1].toUpperCase(); tok = tok.slice(0, vm.index); }
+    var m = tok.match(/^([A-Ga-g])([#b\\u266f\\u266d]*)(.*)$/);
+    if (!m) return null;
+    var pc = LETTER_PC[m[1].toLowerCase()];
+    for (var i = 0; i < m[2].length; i++) {
+      var ch = m[2][i];
+      pc += (ch === '#' || ch === '\\u266f') ? 1 : -1;
+    }
+    pc = ((pc % 12) + 12) % 12;
+    var type = quality(m[3]);
+    return type ? { key: pc + ':' + type, variant: variant } : null;
+  }
+
+  // Trim a cloned card down to a single requested voicing variant ("A" or "B").
+  function filterVariant(clone, variant) {
+    var kept = 0;
+    clone.querySelectorAll('.voicing').forEach(function (v) {
+      if (v.getAttribute('data-variant') === variant) kept++;
+      else v.remove();
+    });
+    var oor = clone.querySelector('.oor');
+    if (oor && kept > 0) oor.remove(); // keep the note only if the chosen variant is impossible
+    var h3 = clone.querySelector('h3');
+    if (h3) {
+      var tag = document.createElement('span');
+      tag.className = 'vtag';
+      tag.textContent = ' (' + variant + ')';
+      h3.appendChild(tag);
+    }
+  }
+
+  var state = { symbols: [], deg: 'chord' };
+  var suppress = false;
+
+  function setUrl(h) {
+    try {
+      history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
+    } catch (e) {
+      suppress = true;
+      location.hash = h || '';
+    }
+  }
+
+  function updateHash() {
+    var parts = [];
+    if (state.symbols.length) parts.push('prog=' + state.symbols.join(','));
+    if (state.deg === 'major') parts.push('deg=major');
+    setUrl(parts.join('&'));
+  }
+
+  function setDeg(mode) {
+    state.deg = mode === 'major' ? 'major' : 'chord';
+    body.setAttribute('data-degrees', state.deg);
+    document.querySelectorAll('.deg-toggle button').forEach(function (b) {
+      b.classList.toggle('on', b.getAttribute('data-degrees') === state.deg);
+    });
+  }
+
+  function applyInput() {
+    var tokens = input.value.split(/[,\\s]+/).filter(Boolean);
+    container.innerHTML = '';
+    var bad = [], symbols = [];
+    tokens.forEach(function (tok) {
+      var p = parseChord(tok);
+      var card = p && cardMap[p.key];
+      if (!card) { bad.push(tok); return; }
+      var clone = card.cloneNode(true);
+      var sym = card.getAttribute('data-symbol');
+      if (p.variant) { filterVariant(clone, p.variant); sym += '(' + p.variant + ')'; }
+      container.appendChild(clone);
+      symbols.push(sym);
+    });
+    state.symbols = symbols;
+    body.classList.toggle('prog', tokens.length > 0);
+    errorEl.textContent = bad.length ? "Didn't recognize: " + bad.join(', ') : '';
+    updateHash();
+  }
+
+  function readHash() {
+    var h = new URLSearchParams(location.hash.replace(/^#/, ''));
+    setDeg(h.get('deg'));
+    var prog = h.get('prog');
+    input.value = prog ? prog.split(',').join(', ') : '';
+    applyInput();
+  }
+
+  input.addEventListener('input', applyInput);
+  clearBtn.addEventListener('click', function () { input.value = ''; applyInput(); input.focus(); });
+
+  document.querySelector('.selector').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-root]');
+    if (!btn) return;
+    if (input.value) { input.value = ''; applyInput(); } // clicking a root leaves progression mode
+    var root = btn.getAttribute('data-root');
+    document.querySelectorAll('.selector button').forEach(function (b) { b.classList.toggle('on', b === btn); });
+    document.querySelectorAll('.root').forEach(function (s) {
+      s.classList.toggle('active', s.getAttribute('data-root') === root);
+    });
+    window.scrollTo({ top: 0 });
+  });
+
+  document.querySelector('.deg-toggle').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-degrees]');
+    if (!btn) return;
+    setDeg(btn.getAttribute('data-degrees'));
+    updateHash();
+  });
+
+  window.addEventListener('hashchange', function () {
+    if (suppress) { suppress = false; return; }
+    readHash();
+  });
+
+  readHash();
+})();
 `;
 
 export function renderHtml(chart: Chart): string {
@@ -181,9 +334,21 @@ export function renderHtml(chart: Chart): string {
         <button data-degrees="major">Major scale</button>
       </div>
     </div>
+    <div class="grow">
+      <div class="ctrl-label">Progression <span class="hint">— in order, repeats OK &middot; add (A)/(B) to force a voicing &middot; bookmarkable</span></div>
+      <div class="prog-input">
+        <input id="prog" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+               placeholder="e.g. Dm7, G7alt, Cmaj7, Am7">
+        <button id="prog-clear" type="button" title="Clear">Clear</button>
+      </div>
+      <div class="prog-error" id="prog-error" role="status"></div>
+    </div>
   </div>
 </header>
-<main>${sections}</main>
+<main>
+  ${sections}
+  <section class="progression-view"><h2 class="root-title">Progression</h2><div class="cards" id="prog-cards"></div></section>
+</main>
 <script>${SCRIPT}</script>
 </body>
 </html>

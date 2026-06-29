@@ -6,12 +6,14 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-import { ROOTS, noteName } from "./theory.ts";
+import { ROOTS, noteName, pitchClass } from "./theory.ts";
 import { CHORD_TYPES, rotateToB } from "./chords.ts";
 import { voice, LOW_MIDI, HIGH_MIDI, type Voicing } from "./voicing.ts";
 
 export interface ChartChord {
   root: string;
+  /** Pitch class of the root (0-11), for spelling-agnostic matching. */
+  rootPc: number;
   type: string;
   typeName: string;
   /** Lead-sheet symbol, e.g. "Cmaj7", "Ebm7", "Gb7alt". */
@@ -37,6 +39,7 @@ export function buildChart(): Chart {
       const B = voice(root, rotateToB(ct.tonesA));
       chords.push({
         root: noteName(root),
+        rootPc: pitchClass(root),
         type: ct.id,
         typeName: ct.name,
         symbol: noteName(root) + ct.symbol,

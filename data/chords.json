@@ -59,6 +59,7 @@
   "chords": [
     {
       "root": "C",
+      "rootPc": 0,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Cmaj7",
@@ -139,6 +140,7 @@
     },
     {
       "root": "C",
+      "rootPc": 0,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Cm7",
@@ -219,6 +221,7 @@
     },
     {
       "root": "C",
+      "rootPc": 0,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "C7",
@@ -299,6 +302,7 @@
     },
     {
       "root": "C",
+      "rootPc": 0,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Cm7b5",
@@ -379,6 +383,7 @@
     },
     {
       "root": "C",
+      "rootPc": 0,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "C7alt",
@@ -459,6 +464,7 @@
     },
     {
       "root": "C",
+      "rootPc": 0,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "C7b9",
@@ -539,6 +545,7 @@
     },
     {
       "root": "C",
+      "rootPc": 0,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Cdim",
@@ -619,6 +626,7 @@
     },
     {
       "root": "Db",
+      "rootPc": 1,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Dbmaj7",
@@ -699,6 +707,7 @@
     },
     {
       "root": "Db",
+      "rootPc": 1,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Dbm7",
@@ -779,6 +788,7 @@
     },
     {
       "root": "Db",
+      "rootPc": 1,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "Db7",
@@ -859,6 +869,7 @@
     },
     {
       "root": "Db",
+      "rootPc": 1,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Dbm7b5",
@@ -939,6 +950,7 @@
     },
     {
       "root": "Db",
+      "rootPc": 1,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "Db7alt",
@@ -1019,6 +1031,7 @@
     },
     {
       "root": "Db",
+      "rootPc": 1,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "Db7b9",
@@ -1099,6 +1112,7 @@
     },
     {
       "root": "Db",
+      "rootPc": 1,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Dbdim",
@@ -1179,6 +1193,7 @@
     },
     {
       "root": "D",
+      "rootPc": 2,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Dmaj7",
@@ -1259,6 +1274,7 @@
     },
     {
       "root": "D",
+      "rootPc": 2,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Dm7",
@@ -1339,6 +1355,7 @@
     },
     {
       "root": "D",
+      "rootPc": 2,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "D7",
@@ -1419,6 +1436,7 @@
     },
     {
       "root": "D",
+      "rootPc": 2,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Dm7b5",
@@ -1499,6 +1517,7 @@
     },
     {
       "root": "D",
+      "rootPc": 2,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "D7alt",
@@ -1579,6 +1598,7 @@
     },
     {
       "root": "D",
+      "rootPc": 2,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "D7b9",
@@ -1659,6 +1679,7 @@
     },
     {
       "root": "D",
+      "rootPc": 2,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Ddim",
@@ -1739,6 +1760,7 @@
     },
     {
       "root": "Eb",
+      "rootPc": 3,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Ebmaj7",
@@ -1819,6 +1841,7 @@
     },
     {
       "root": "Eb",
+      "rootPc": 3,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Ebm7",
@@ -1899,6 +1922,7 @@
     },
     {
       "root": "Eb",
+      "rootPc": 3,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "Eb7",
@@ -1979,6 +2003,7 @@
     },
     {
       "root": "Eb",
+      "rootPc": 3,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Ebm7b5",
@@ -2059,6 +2084,7 @@
     },
     {
       "root": "Eb",
+      "rootPc": 3,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "Eb7alt",
@@ -2139,6 +2165,7 @@
     },
     {
       "root": "Eb",
+      "rootPc": 3,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "Eb7b9",
@@ -2219,6 +2246,7 @@
     },
     {
       "root": "Eb",
+      "rootPc": 3,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Ebdim",
@@ -2299,6 +2327,7 @@
     },
     {
       "root": "E",
+      "rootPc": 4,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Emaj7",
@@ -2379,6 +2408,7 @@
     },
     {
       "root": "E",
+      "rootPc": 4,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Em7",
@@ -2459,6 +2489,7 @@
     },
     {
       "root": "E",
+      "rootPc": 4,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "E7",
@@ -2539,6 +2570,7 @@
     },
     {
       "root": "E",
+      "rootPc": 4,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Em7b5",
@@ -2619,6 +2651,7 @@
     },
     {
       "root": "E",
+      "rootPc": 4,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "E7alt",
@@ -2699,6 +2732,7 @@
     },
     {
       "root": "E",
+      "rootPc": 4,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "E7b9",
@@ -2779,6 +2813,7 @@
     },
     {
       "root": "E",
+      "rootPc": 4,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Edim",
@@ -2859,6 +2894,7 @@
     },
     {
       "root": "F",
+      "rootPc": 5,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Fmaj7",
@@ -2939,6 +2975,7 @@
     },
     {
       "root": "F",
+      "rootPc": 5,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Fm7",
@@ -3019,6 +3056,7 @@
     },
     {
       "root": "F",
+      "rootPc": 5,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "F7",
@@ -3099,6 +3137,7 @@
     },
     {
       "root": "F",
+      "rootPc": 5,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Fm7b5",
@@ -3179,6 +3218,7 @@
     },
     {
       "root": "F",
+      "rootPc": 5,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "F7alt",
@@ -3259,6 +3299,7 @@
     },
     {
       "root": "F",
+      "rootPc": 5,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "F7b9",
@@ -3339,6 +3380,7 @@
     },
     {
       "root": "F",
+      "rootPc": 5,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Fdim",
@@ -3419,6 +3461,7 @@
     },
     {
       "root": "Gb",
+      "rootPc": 6,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Gbmaj7",
@@ -3499,6 +3542,7 @@
     },
     {
       "root": "Gb",
+      "rootPc": 6,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Gbm7",
@@ -3579,6 +3623,7 @@
     },
     {
       "root": "Gb",
+      "rootPc": 6,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "Gb7",
@@ -3659,6 +3704,7 @@
     },
     {
       "root": "Gb",
+      "rootPc": 6,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Gbm7b5",
@@ -3739,6 +3785,7 @@
     },
     {
       "root": "Gb",
+      "rootPc": 6,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "Gb7alt",
@@ -3819,6 +3866,7 @@
     },
     {
       "root": "Gb",
+      "rootPc": 6,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "Gb7b9",
@@ -3899,6 +3947,7 @@
     },
     {
       "root": "Gb",
+      "rootPc": 6,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Gbdim",
@@ -3979,6 +4028,7 @@
     },
     {
       "root": "G",
+      "rootPc": 7,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Gmaj7",
@@ -4059,6 +4109,7 @@
     },
     {
       "root": "G",
+      "rootPc": 7,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Gm7",
@@ -4139,6 +4190,7 @@
     },
     {
       "root": "G",
+      "rootPc": 7,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "G7",
@@ -4219,6 +4271,7 @@
     },
     {
       "root": "G",
+      "rootPc": 7,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Gm7b5",
@@ -4299,6 +4352,7 @@
     },
     {
       "root": "G",
+      "rootPc": 7,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "G7alt",
@@ -4379,6 +4433,7 @@
     },
     {
       "root": "G",
+      "rootPc": 7,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "G7b9",
@@ -4459,6 +4514,7 @@
     },
     {
       "root": "G",
+      "rootPc": 7,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Gdim",
@@ -4539,6 +4595,7 @@
     },
     {
       "root": "Ab",
+      "rootPc": 8,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Abmaj7",
@@ -4619,6 +4676,7 @@
     },
     {
       "root": "Ab",
+      "rootPc": 8,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Abm7",
@@ -4699,6 +4757,7 @@
     },
     {
       "root": "Ab",
+      "rootPc": 8,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "Ab7",
@@ -4779,6 +4838,7 @@
     },
     {
       "root": "Ab",
+      "rootPc": 8,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Abm7b5",
@@ -4859,6 +4919,7 @@
     },
     {
       "root": "Ab",
+      "rootPc": 8,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "Ab7alt",
@@ -4939,6 +5000,7 @@
     },
     {
       "root": "Ab",
+      "rootPc": 8,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "Ab7b9",
@@ -5019,6 +5081,7 @@
     },
     {
       "root": "Ab",
+      "rootPc": 8,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Abdim",
@@ -5099,6 +5162,7 @@
     },
     {
       "root": "A",
+      "rootPc": 9,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Amaj7",
@@ -5179,6 +5243,7 @@
     },
     {
       "root": "A",
+      "rootPc": 9,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Am7",
@@ -5259,6 +5324,7 @@
     },
     {
       "root": "A",
+      "rootPc": 9,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "A7",
@@ -5339,6 +5405,7 @@
     },
     {
       "root": "A",
+      "rootPc": 9,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Am7b5",
@@ -5419,6 +5486,7 @@
     },
     {
       "root": "A",
+      "rootPc": 9,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "A7alt",
@@ -5499,6 +5567,7 @@
     },
     {
       "root": "A",
+      "rootPc": 9,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "A7b9",
@@ -5579,6 +5648,7 @@
     },
     {
       "root": "A",
+      "rootPc": 9,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Adim",
@@ -5659,6 +5729,7 @@
     },
     {
       "root": "Bb",
+      "rootPc": 10,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Bbmaj7",
@@ -5739,6 +5810,7 @@
     },
     {
       "root": "Bb",
+      "rootPc": 10,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Bbm7",
@@ -5819,6 +5891,7 @@
     },
     {
       "root": "Bb",
+      "rootPc": 10,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "Bb7",
@@ -5899,6 +5972,7 @@
     },
     {
       "root": "Bb",
+      "rootPc": 10,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Bbm7b5",
@@ -5979,6 +6053,7 @@
     },
     {
       "root": "Bb",
+      "rootPc": 10,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "Bb7alt",
@@ -6059,6 +6134,7 @@
     },
     {
       "root": "Bb",
+      "rootPc": 10,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "Bb7b9",
@@ -6139,6 +6215,7 @@
     },
     {
       "root": "Bb",
+      "rootPc": 10,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Bbdim",
@@ -6219,6 +6296,7 @@
     },
     {
       "root": "B",
+      "rootPc": 11,
       "type": "maj7",
       "typeName": "Major 7",
       "symbol": "Bmaj7",
@@ -6299,6 +6377,7 @@
     },
     {
       "root": "B",
+      "rootPc": 11,
       "type": "min7",
       "typeName": "Minor 7",
       "symbol": "Bm7",
@@ -6379,6 +6458,7 @@
     },
     {
       "root": "B",
+      "rootPc": 11,
       "type": "dom7",
       "typeName": "Dom 7",
       "symbol": "B7",
@@ -6459,6 +6539,7 @@
     },
     {
       "root": "B",
+      "rootPc": 11,
       "type": "m7b5",
       "typeName": "Half dim (m7b5)",
       "symbol": "Bm7b5",
@@ -6539,6 +6620,7 @@
     },
     {
       "root": "B",
+      "rootPc": 11,
       "type": "alt7",
       "typeName": "7alt",
       "symbol": "B7alt",
@@ -6619,6 +6701,7 @@
     },
     {
       "root": "B",
+      "rootPc": 11,
       "type": "dom7b9",
       "typeName": "7b9",
       "symbol": "B7b9",
@@ -6699,6 +6782,7 @@
     },
     {
       "root": "B",
+      "rootPc": 11,
       "type": "dim7",
       "typeName": "Dim 7",
       "symbol": "Bdim",
