@@ -28,7 +28,8 @@ function voicingBlock(variant: string, v: Voicing): string {
     `<div class="voicing" data-variant="${variant}">` +
     `<div class="vhead"><span class="variant">Type ${variant}</span>` +
     `<span class="formula"><span class="deg-chord">${esc(v.chordDegrees)}</span>` +
-    `<span class="deg-major">${esc(v.majorDegrees)}</span></span></div>` +
+    `<span class="deg-major">${esc(v.majorDegrees)}</span></span>` +
+    `<button class="v-add" type="button" data-variant="${variant}" title="Add Type ${variant} to progression" aria-label="Add Type ${variant} voicing to progression">+</button></div>` +
     keyboardSvg(v.notes.map((n) => n.midi)) +
     `<div class="chips">${v.notes.map(chip).join("")}</div>` +
     `</div>`
@@ -68,7 +69,7 @@ function rootSection(chart: Chart, root: string, active: boolean): string {
 
 const STYLE = `
 :root { --bg:#f4f5f7; --card:#fff; --ink:#1c2024; --muted:#6b7280; --line:#e3e6ea;
-  --accent:#2f6fed; --active-white:#ffd24a; --active-black:#e6912a; }
+  --accent:#2f6fed; --active:#ffd24a; --key-line:#8b9198; }
 * { box-sizing: border-box; }
 body { margin:0; font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   color:var(--ink); background:var(--bg); }
@@ -105,20 +106,29 @@ body.prog .progression-view { display:block; }
 body.prog .selector button.on { background:var(--card); color:var(--ink); border-color:var(--line); }
 .root-title { font-size:15px; color:var(--muted); font-weight:600; margin:0 0 12px; }
 .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:11px;
+.card { position:relative; background:var(--card); border:1px solid var(--line); border-radius:11px;
   padding:14px 14px 10px; }
 .card h3 { margin:0 0 10px; font-size:17px; font-variant-ligatures:none; }
 .card h3 .vtag { color:var(--muted); font-weight:500; }
+.v-add, .v-remove { margin-left:auto; align-self:center; width:22px; height:22px; padding:0; flex:none;
+  border-radius:50%; border:1px solid var(--line); background:var(--card); color:var(--muted);
+  font-size:15px; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center; }
+.v-add:hover { border-color:var(--accent); color:var(--accent); }
+.v-add.added { border-color:#2e9e5b; color:#2e9e5b; }
+.v-remove { border-color:#e4b6af; color:#c0392b; }
+.v-remove:hover { background:#c0392b; border-color:#c0392b; color:#fff; }
+.v-remove.card-level { position:absolute; top:11px; right:11px; width:26px; height:26px; margin:0; }
+.prog-input button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
 .voicing { margin-bottom:12px; }
 .vhead { display:flex; align-items:baseline; gap:8px; margin-bottom:5px; }
 .variant { font-weight:700; background:var(--bg); border:1px solid var(--line);
   border-radius:5px; padding:0 7px; font-size:13px; }
 .formula { color:var(--muted); font-size:13px; font-variant-numeric:tabular-nums; }
 .kbd { display:block; width:100%; max-width:300px; height:auto; }
-.kbd .white { fill:#fff; stroke:#c4c8cd; stroke-width:1; }
+.kbd .white { fill:#fff; stroke:var(--key-line); stroke-width:1; }
 .kbd .black { fill:#23262b; }
-.kbd .white.active { fill:var(--active-white); }
-.kbd .black.active { fill:var(--active-black); }
+.kbd .white.active { fill:var(--active); }
+.kbd .black.active { fill:var(--active); stroke:var(--key-line); stroke-width:1; }
 .kbd-label { fill:#aab; font-size:7px; font-family:system-ui,sans-serif; }
 .chips { display:flex; gap:6px; margin-top:7px; flex-wrap:wrap; }
 .chip { display:flex; flex-direction:column; align-items:center; min-width:38px;
@@ -139,11 +149,12 @@ footer { color:var(--muted); font-size:12px; padding:0 20px 40px; max-width:1180
   .root + .root { page-break-before: always; }
   .cards { grid-template-columns:repeat(2,1fr); }
   .card { border-color:#999; break-inside:avoid; }
-  .kbd .white.active { fill:#c8c8c8; } .kbd .black.active { fill:#000; }
+  .kbd .active { fill:#c8c8c8; }
   body { background:#fff; }
   /* In progression mode, print only the chosen chords. */
   body.prog .root { display:none !important; }
   body.prog .progression-view { display:block; }
+  .v-add, .v-remove { display:none; }
 }
 `;
 
@@ -154,6 +165,7 @@ const SCRIPT = `
   var clearBtn = document.getElementById('prog-clear');
   var errorEl = document.getElementById('prog-error');
   var container = document.getElementById('prog-cards');
+  var viewBtn = document.getElementById('prog-view');
 
   // "<pitchClass>:<typeId>" -> card element, so matching ignores enharmonic spelling.
   var cardMap = {};
@@ -211,12 +223,13 @@ const SCRIPT = `
     if (h3) {
       var tag = document.createElement('span');
       tag.className = 'vtag';
-      tag.textContent = ' (' + variant + ')';
+      tag.textContent = ' (Type ' + variant + ')';
       h3.appendChild(tag);
     }
   }
 
-  var state = { symbols: [], deg: 'chord' };
+  // state.symbols (ordered canonical symbols, e.g. "Dm7" / "Bbmaj7(A)") is the source of truth.
+  var state = { symbols: [], deg: 'chord', view: 'browse' };
   var suppress = false;
 
   function setUrl(h) {
@@ -243,41 +256,136 @@ const SCRIPT = `
     });
   }
 
-  function applyInput() {
-    var tokens = input.value.split(/[,\\s]+/).filter(Boolean);
+  function updateViewButton() {
+    var n = state.symbols.length;
+    viewBtn.hidden = n === 0;
+    viewBtn.textContent = state.view === 'prog' ? 'Browse chords' : 'Show progression (' + n + ')';
+    viewBtn.classList.toggle('on', state.view === 'prog');
+  }
+
+  function setView(v) {
+    state.view = v;
+    body.classList.toggle('prog', v === 'prog');
+    updateViewButton();
+  }
+
+  function syncBox() { input.value = state.symbols.join(', '); }
+
+  function makeRemoveBtn(idx, variant, cardLevel) {
+    var rm = document.createElement('button');
+    rm.className = 'v-remove' + (cardLevel ? ' card-level' : '');
+    rm.type = 'button';
+    rm.textContent = '\\u2212';
+    rm.title = 'Remove from progression';
+    rm.setAttribute('data-idx', String(idx));
+    rm.setAttribute('data-variant', variant);
+    return rm;
+  }
+
+  // Rebuild the progression cards from state.symbols, dropping any that no longer resolve
+  // and wiring a per-voicing remove button onto each.
+  function renderProgression() {
     container.innerHTML = '';
+    var clean = [];
+    state.symbols.forEach(function (sym) {
+      var p = parseChord(sym);
+      var card = p && cardMap[p.key];
+      if (!card) return;
+      var idx = clean.push(sym) - 1;
+      var clone = card.cloneNode(true);
+      if (p.variant) filterVariant(clone, p.variant);
+      var blocks = clone.querySelectorAll('.voicing');
+      blocks.forEach(function (block) {
+        var rm = makeRemoveBtn(idx, block.getAttribute('data-variant'), false);
+        var addBtn = block.querySelector('.v-add');
+        if (addBtn) addBtn.replaceWith(rm);
+        else block.querySelector('.vhead').appendChild(rm);
+      });
+      if (blocks.length === 0) clone.appendChild(makeRemoveBtn(idx, p.variant || 'A', true));
+      container.appendChild(clone);
+    });
+    state.symbols = clean;
+    updateViewButton();
+    updateHash();
+  }
+
+  // Parse the text box into canonical symbols (used while the user types).
+  function setSymbolsFromInput() {
+    var tokens = input.value.split(/[,\\s]+/).filter(Boolean);
     var bad = [], symbols = [];
     tokens.forEach(function (tok) {
       var p = parseChord(tok);
       var card = p && cardMap[p.key];
       if (!card) { bad.push(tok); return; }
-      var clone = card.cloneNode(true);
-      var sym = card.getAttribute('data-symbol');
-      if (p.variant) { filterVariant(clone, p.variant); sym += '(' + p.variant + ')'; }
-      container.appendChild(clone);
-      symbols.push(sym);
+      symbols.push(card.getAttribute('data-symbol') + (p.variant ? '(' + p.variant + ')' : ''));
     });
     state.symbols = symbols;
-    body.classList.toggle('prog', tokens.length > 0);
     errorEl.textContent = bad.length ? "Didn't recognize: " + bad.join(', ') : '';
-    updateHash();
+    setView(tokens.length ? 'prog' : 'browse');
+    renderProgression();
+  }
+
+  function addChord(sym) {
+    state.symbols.push(sym);
+    syncBox();
+    errorEl.textContent = '';
+    renderProgression(); // stays in the current view so you can keep adding while browsing
+  }
+
+  // Remove the clicked voicing. For a "both"-entry (no variant), drop just that voicing,
+  // leaving the other; for a variant-specific entry, remove the whole slot.
+  function removeVoicing(idx, variant) {
+    var p = parseChord(state.symbols[idx]);
+    var other = variant === 'A' ? 'B' : 'A';
+    var card = p && cardMap[p.key];
+    if (p && !p.variant && card && card.querySelector('.voicing[data-variant="' + other + '"]')) {
+      state.symbols[idx] = card.getAttribute('data-symbol') + '(' + other + ')';
+    } else {
+      state.symbols.splice(idx, 1);
+    }
+    syncBox();
+    if (!state.symbols.length) setView('browse');
+    renderProgression();
   }
 
   function readHash() {
     var h = new URLSearchParams(location.hash.replace(/^#/, ''));
     setDeg(h.get('deg'));
     var prog = h.get('prog');
-    input.value = prog ? prog.split(',').join(', ') : '';
-    applyInput();
+    state.symbols = prog ? prog.split(',') : [];
+    syncBox();
+    errorEl.textContent = '';
+    setView(state.symbols.length ? 'prog' : 'browse');
+    renderProgression();
   }
 
-  input.addEventListener('input', applyInput);
-  clearBtn.addEventListener('click', function () { input.value = ''; applyInput(); input.focus(); });
+  input.addEventListener('input', setSymbolsFromInput);
+  clearBtn.addEventListener('click', function () {
+    state.symbols = []; syncBox(); errorEl.textContent = ''; setView('browse'); renderProgression(); input.focus();
+  });
+  viewBtn.addEventListener('click', function () { setView(state.view === 'prog' ? 'browse' : 'prog'); });
+
+  // Delegated per-voicing +/- handling for cards in both views.
+  document.querySelector('main').addEventListener('click', function (e) {
+    var add = e.target.closest('.v-add');
+    if (add) {
+      var card = add.closest('.card');
+      if (card) {
+        addChord(card.getAttribute('data-symbol') + '(' + add.getAttribute('data-variant') + ')');
+        add.textContent = '\\u2713';
+        add.classList.add('added');
+        setTimeout(function () { add.textContent = '+'; add.classList.remove('added'); }, 600);
+      }
+      return;
+    }
+    var rm = e.target.closest('.v-remove');
+    if (rm) removeVoicing(parseInt(rm.getAttribute('data-idx'), 10), rm.getAttribute('data-variant'));
+  });
 
   document.querySelector('.selector').addEventListener('click', function (e) {
     var btn = e.target.closest('button[data-root]');
     if (!btn) return;
-    if (input.value) { input.value = ''; applyInput(); } // clicking a root leaves progression mode
+    setView('browse'); // keep the progression; just go back to browsing
     var root = btn.getAttribute('data-root');
     document.querySelectorAll('.selector button').forEach(function (b) { b.classList.toggle('on', b === btn); });
     document.querySelectorAll('.root').forEach(function (s) {
@@ -340,6 +448,7 @@ export function renderHtml(chart: Chart): string {
         <input id="prog" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
                placeholder="e.g. Dm7, G7alt, Cmaj7, Am7">
         <button id="prog-clear" type="button" title="Clear">Clear</button>
+        <button id="prog-view" type="button" hidden>Show progression</button>
       </div>
       <div class="prog-error" id="prog-error" role="status"></div>
     </div>
