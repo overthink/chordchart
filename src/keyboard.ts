@@ -3,7 +3,7 @@
 // (and the print stylesheet can recolour them for paper).
 
 const FIRST_MIDI = 48; // C3
-const LAST_MIDI = 72; // C5
+const LAST_MIDI = 71; // B4 (nothing is voiced above G4, so the trailing C5 isn't needed)
 
 const WHITE_W = 24;
 const WHITE_H = 120;
